@@ -107,7 +107,7 @@ export default async function handler(req, res) {
         limit: { daily_translator_requests: DAILY_REQUESTS, used: usedReqs },
         message:
           `Has alcanzado el límite diario del traductor (${DAILY_REQUESTS} traducciones/día). ` +
-          `Vuelve mañana o mejora de plan.`,
+          `Vuelve mañana.`,
       });
     }
   } catch (e) {

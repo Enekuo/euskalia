@@ -25,7 +25,7 @@ import HowItWorks from "@/components/HowItWorks";
 import ToolFaq from "@/components/faq/ToolFaq";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
-import UpgradeBanner from "@/components/UpgradeBanner";
+import LimitNotice from "@/components/LimitNotice";
 import ExpandModal from "@/components/ExpandModal";
 import {
   DropdownMenu,
@@ -1556,7 +1556,7 @@ return (
               {!!limitType && !loading && !result && !errorMsg ? (
                 <div className="h-full w-full relative flex items-center justify-center px-6">
                   <div className="w-full max-w-3xl space-y-3">
-                    <UpgradeBanner to="/soporte" />
+                    <LimitNotice to="/soporte" />
                   </div>
 
                   <div className="absolute left-6 right-6 bottom-20 z-10">

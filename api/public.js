@@ -680,7 +680,7 @@ REGLA CRÍTICA DE DESTINO:
             limit: { daily_summary_requests: FREE_SUMMARY_DAILY_REQUESTS, used: usedReqs },
             message:
               `Has alcanzado el límite diario del resumidor (${FREE_SUMMARY_DAILY_REQUESTS} resúmenes/día). ` +
-              `Vuelve mañana o mejora de plan.`
+              `Vuelve mañana.`
           });
         }
       } catch (e) {
@@ -701,7 +701,7 @@ REGLA CRÍTICA DE DESTINO:
             limit: { daily_translator_requests: FREE_TRANSLATOR_DAILY_REQUESTS, used: usedReqs },
             message:
               `Has alcanzado el límite diario del traductor (${FREE_TRANSLATOR_DAILY_REQUESTS} traducciones/día). ` +
-              `Vuelve mañana o mejora de plan.`
+              `Vuelve mañana.`
           });
         }
       } catch (e) {
@@ -722,7 +722,7 @@ REGLA CRÍTICA DE DESTINO:
             limit: { daily_corrector_requests: FREE_CORRECTOR_DAILY_REQUESTS, used: usedReqs },
             message:
               `Has alcanzado el límite diario del corrector (${FREE_CORRECTOR_DAILY_REQUESTS} correcciones/día). ` +
-              `Vuelve mañana o mejora de plan.`
+              `Vuelve mañana.`
           });
         }
       } catch (e) {
@@ -803,9 +803,9 @@ REGLA CRÍTICA DE DESTINO:
           error: "Daily quota exceeded",
           limit: { daily_tokens: DAILY_TOKENS, used_tokens: used, tool },
           message:
-            `Has alcanzado la cuota diaria del plan gratis. ` +
+            `Has alcanzado la cuota diaria. ` +
             `Disponible: ${DAILY_TOKENS.toLocaleString()} tokens/día. ` +
-            `Vuelve mañana o mejora de plan.`
+            `Vuelve mañana.`
         });
       }
     } catch (e) {

@@ -20,7 +20,7 @@ import FeaturesSection from "@/components/FeaturesSection";
 import HowItWorks from "@/components/HowItWorks";
 import ToolFaq from "@/components/faq/ToolFaq";
 import Footer from "@/components/Footer";
-import UpgradeBanner from "@/components/UpgradeBanner";
+import LimitNotice from "@/components/LimitNotice";
 import SpeechInputButton from "@/components/SpeechInputButton";
 import ToolsSidebar from "@/components/ToolsSidebar";
 import ExpandModal from "@/components/ExpandModal";
@@ -1940,7 +1940,7 @@ alternativesRequestRef.current += 1;
                   {isLimitReached && (
                     <>
                       <div className="absolute left-6 md:left-8 right-6 md:right-8 top-1/2 -translate-y-1/2 z-10">
-                        <UpgradeBanner />
+                        <LimitNotice />
                       </div>
 
                       {!!err && (

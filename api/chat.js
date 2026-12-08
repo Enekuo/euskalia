@@ -241,7 +241,7 @@ Responde SOLO con la traducción final en el idioma de destino y mantén en lo p
         error: "Input too long",
         limit: { max_chars: FREE_MAX_CHARS },
         message:
-          `El texto es demasiado largo para el plan gratis. Máximo ${FREE_MAX_CHARS.toLocaleString()} caracteres por petición. ` +
+          `El texto es demasiado largo. Máximo ${FREE_MAX_CHARS.toLocaleString()} caracteres por petición. ` +
           `Divide el texto y vuelve a intentarlo.`
       });
     }
@@ -276,9 +276,9 @@ Responde SOLO con la traducción final en el idioma de destino y mantén en lo p
           error: "Daily quota exceeded",
           limit: { daily_tokens: FREE_DAILY_TOKENS, used_tokens: used },
           message:
-            `Has alcanzado la cuota diaria del plan gratis. ` +
+            `Has alcanzado la cuota diaria. ` +
             `Disponible: ${FREE_DAILY_TOKENS.toLocaleString()} tokens/día. ` +
-            `Vuelve mañana o mejora de plan.`
+            `Vuelve mañana.`
         });
       }
       // no reservamos aún; sumaremos tras obtener usage real

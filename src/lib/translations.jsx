@@ -10,9 +10,6 @@ export const translations = {
     header: {
     tools:     { ES: "Herramientas",  EUS: "Tresnak",        EN: "Tools",        FR: "Outils" },
     resources: { ES: "Recursos",      EUS: "Baliabideak",    EN: "Resources",    FR: "Ressources" },
-    pricing:   { ES: "Precios",       EUS: "Prezioak",       EN: "Pricing",      FR: "Tarifs" },
-    signIn:    { ES: "Iniciar sesión",EUS: "Hasi saioa",     EN: "Sign in",      FR: "Connexion" },
-    startFree: { ES: "Crear cuenta",  EUS: "Sortu kontua",   EN: "Create account",FR: "Créer un compte" },
     assistant: { ES: "Asistente de IA", EUS: "IA laguntzailea", EN: "AI Assistant", FR: "Assistant IA" },
     contact:   { ES: "Contacto",      EUS: "Kontaktua",      EN: "Contact",      FR: "Contact" },
     more_information: { ES: "Más información", EUS: "Informazio gehiago", EN: "More information", FR: "Plus d'informations" },
@@ -526,7 +523,6 @@ paraphraser_delete_input_aria: { ES: "Eliminar texto de entrada y resultado", EU
 paraphraser_delete_input_title: { ES: "Eliminar texto de entrada y resultado", EUS: "Ezabatu sarrerako testua eta emaitza", EN: "Delete input text and result", FR: "Supprimer le texte source et le résultat" },
 paraphraser_output_language_aria: { ES: "Idioma de salida", EUS: "Irteerako hizkuntza", EN: "Output language", FR: "Langue de sortie" },
 paraphraser_error_generic: { ES: "Error creando el parafraseo.", EUS: "Errorea parafraseoa sortzean.", EN: "Error generating paraphrase.", FR: "Erreur lors de la création de la reformulation." },
-paraphraser_error_auth_required: { ES: "Necesitas iniciar sesión para usar Pro.", EUS: "Saioa hasi behar duzu Pro erabiltzeko.", EN: "You need to log in to use Pro.", FR: "Vous devez vous connecter pour utiliser Pro." },
 paraphraser_daily_limit_reached: {
    ES: "Has superado el límite diario de solicitudes del parafraseador.",
   EUS: "Parafraseatzailearen eguneko eskaera-muga gainditu duzu.",

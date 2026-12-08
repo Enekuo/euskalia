@@ -35,7 +35,7 @@ import FeaturesSection from "@/components/FeaturesSection";
 import HowItWorks from "@/components/HowItWorks";
 import ToolFaq from "@/components/faq/ToolFaq";
 import Footer from "@/components/Footer";
-import UpgradeBanner from "@/components/UpgradeBanner";
+import LimitNotice from "@/components/LimitNotice";
 import ExpandModal from "@/components/ExpandModal";
 
 // Límites de caracteres de ENTRADA del resumidor. Deben coincidir con la validación del
@@ -1269,7 +1269,7 @@ return (
                       {errorKind === "limit" ? (
                         <div className="h-full w-full relative flex items-center justify-center px-3 sm:px-6">
                           <div className="w-full max-w-3xl space-y-3">
-                            <UpgradeBanner />
+                            <LimitNotice />
                           </div>
 
                           <div className="absolute left-6 sm:left-8 right-6 sm:right-8 bottom-20 z-10">

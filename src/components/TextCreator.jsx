@@ -20,7 +20,7 @@ import { Link } from "react-router-dom";
 import { Type, Share2, X, Copy, Trash, Check, Maximize2 } from "lucide-react";
 import { useTranslation } from "@/lib/translations";
 import { Button } from "@/components/ui/button";
-import UpgradeBanner from "@/components/UpgradeBanner";
+import LimitNotice from "@/components/LimitNotice";
 import ToolsSidebar from "@/components/ToolsSidebar";
 import BenefitsSection from "@/components/BenefitsSection";
 import HowItWorks from "@/components/HowItWorks";
@@ -861,7 +861,7 @@ return (
               {!!limitType && !loading && !result && !errorMsg ? (
                 <div className="h-full w-full relative flex items-center justify-center px-6">
                   <div className="w-full max-w-3xl space-y-3">
-                    <UpgradeBanner to="/soporte" />
+                    <LimitNotice to="/soporte" />
                   </div>
 
                   <div className="absolute left-6 right-6 bottom-20 z-10">
